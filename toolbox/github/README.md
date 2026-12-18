@@ -233,12 +233,12 @@ See for example:
 ```text
 GITHUB_API_TOKEN=your-token
 ORGANIZATION_NAME=Orange-OpenSource
-TOP_N_PROG_LANG=5
+TOP_N_PROG_LANG=10
 TOP_N_LEAST_PROG_LANG=5
 TOP_N_LICENSES=5
-TOP_N_CONTRIBUTORS_OVERALL=10
-TOP_N_CONTRIBUTORS_FOR_YEAR=10
-TOP_N_REPOS_MOST_COMMITS=5
+TOP_N_CONTRIBUTORS_OVERALL=20
+TOP_N_CONTRIBUTORS_FOR_YEAR=20
+TOP_N_REPOS_MOST_COMMITS=20
 ```
 
 Run the following command to compute a year review of the organization
@@ -252,6 +252,19 @@ python3.8 github-year-review.py --year 2024
 
 # For year 2024 and commits counts computing (can be time expansive)
 python3.8 github-year-review.py --year 2024 --count-commits
+```
+
+You may face troubles with externally managed environments if you use macOS and installed Python using Homebrew. To fix this issue, use a virtual environment for your project (here named .venv):
+
+```shell
+# Create virtual environment
+python3 -m venv .venv
+
+# Activate it
+source .venv/bin/activate
+
+# Install dependencies again
+python -m pip install -r requirements.txt
 ```
 
 ### Get projects using dependencies
