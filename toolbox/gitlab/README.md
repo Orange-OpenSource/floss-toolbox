@@ -98,8 +98,21 @@ Run the following command to compute a year review of the organization
 # Do not forget to install dependencies
 pip install -r requirements.txt
 
-# For year 2024
-python3.8 gitlab-year-review.py --year 2024
+# For year 2026
+python3.8 gitlab-year-review.py --year 2026
+```
+
+You can use, if needed, a virtual environment instead of you installed before for example Python with Homebrew.
+
+```
+# Create the virtual environment
+python3 -m venv .venv
+
+# Install the requirements
+python -m  pip install -r requirements.txt
+
+# Run the script
+python3 gitlab-year-review.py --year 2026
 ```
 
 ### Get projects using dependencies
